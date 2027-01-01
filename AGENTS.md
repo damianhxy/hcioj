@@ -14,7 +14,7 @@ which would send it work, has no callers. Don't restore grading, and never run s
 ## Run and check
 
 - Node: the version in `.node-version` (also the `engines` floor in `package.json`). On Docker
-  use a full Debian trixie image (e.g. `node:22.23.4-trixie`): bookworm's glibc is too old for
+  use a full Debian trixie image (e.g. `node:22.23.5-trixie`): bookworm's glibc is too old for
   better-sqlite3's prebuilt binary, and slim images lack the tools to build it from source.
 - `npm ci --engine-strict`, then copy `.env.example` to `.env` and set `SESSION_SECRET` (32+
   characters) and `API_SECRET` (16+). Run `npm start` (or `npm run dev`) **from the repo root**;
