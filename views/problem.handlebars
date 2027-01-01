@@ -179,7 +179,7 @@
 					<tbody style="overflow: auto;" id="yourSubmissions">
 						{{#each submissions}}
 						<tr>
-							<td><a href="{{#if ../contest}}/contests/{{../../contest.id}}{{/if}}/submissions/{{this.numid}}">{{this.numid}}</a></td>
+							<td><a href="{{#if ../contest}}/contests/{{../contest.id}}{{/if}}/submissions/{{this.numid}}">{{this.numid}}</a></td>
 							<td>{{this.submitted_date}}</td>
 							<td>{{this.language}}</td>
 							<td>{{this.runtime}}s</td>
