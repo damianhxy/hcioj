@@ -3,13 +3,13 @@
 		<div class="container">
 			<div class="header">
 				<i class="fa fa-cube"></i>
-				<h2><a href="/problems/{{submission.problem}}">{{title}}</a> <small><a href="/users/{{submission.user}}">{{subtitle}}</a></small></h2>
+				<h2><a href="{{#if contest}}/contests/{{contest.id}}{{/if}}/problems/{{problem.title}}">{{title}}</a> <small><a href="/users/{{submission.user}}">{{subtitle}}</a></small></h2>
 			</div>
 		</div>
 	</div>
 </div>
 
-<form method="post" action="{{#if contest}}/contests/{{contest.id}}{{else}}/submissions{{/if}}/submit/{{submission.problem}}" id="submitform">
+<form method="post" action="{{#if contest}}/contests/{{contest.id}}{{else}}/submissions{{/if}}/submit/{{problem.title}}" id="submitform">
 		<input type="hidden" name="_csrf" value="{{csrfToken}}" />
 <div class="frame">
 	<div class="bit-2 left">

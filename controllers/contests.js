@@ -156,7 +156,6 @@ router.get("/:id/submissions/:sub", ensureAuthenticated, async function (req, re
     }
     const prob = await problem.get(sub.title);
     sub.verdict = sub.verdict.charAt(0).toUpperCase() + sub.verdict.slice(1); // Capitalize
-    sub.language = settings.LANGUAGES[sub.language]; // Change language to be displayed
     sub.compile = sub.compile ? atob(sub.compile) : "";
     res.render("submission", {
       user: req.user,

@@ -29,7 +29,7 @@
 					</thead>
 					{{#each problems}}
 					<tr>
-						<td><a href="{{#if ../contest}}/contests/{{../../contest.id}}{{/if}}/problems/{{this.title}}">{{this.title}}</a></td>
+						<td><a href="{{#if ../contest}}/contests/{{../contest.id}}{{/if}}/problems/{{this.title}}">{{this.title}}</a></td>
 						<td><a href="/search?query={{this.subtitle}}" class="pltags">{{this.subtitle}}</a></td>
 						<td>{{#each this.tags}}<a href="/search?query={{this}}" class="pltags">{{this}}</a> {{/each}}</td>
 						<td>
